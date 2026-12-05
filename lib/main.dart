@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'screens/vender/vendor_dashboard.dart';
 
 void main() {
   runApp(const EventHubApp());
 }
-
 class EventHubApp extends StatelessWidget {
   const EventHubApp({super.key});
 
   @override
-  Widget build(BuildContext context) { -
+  Widget build(BuildContext context) { 
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: SplashScreen(),
+      home: VendorDashboard(),
     );
   }
 }
